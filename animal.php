@@ -10,14 +10,20 @@ class Animal{
     function hacerSonido(){
         echo "sonido genérico";
     }
+    function presentacion(){
+        echo "Hola me llamo: ". $this->nombre;
+    }
 
 }
  class Perro extends Animal{
-
+    //override
+    function __construct($nombre){
+        parent::__construct($nombre);
+    }
     function hacerSonido(){
         echo "Guau";
     }
-
+   
  }
 
  class Gato extends Animal{
