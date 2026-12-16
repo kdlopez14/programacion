@@ -1,10 +1,13 @@
 <?php 
-require_once 'animal.php';
+require_once 'autoload.php'; 
 
-$perro = new Perro('pepe');
-$perro->hacerSonido();
+$perro = new Perro('pablo');
 $perro->presentacion();
+$perro->hacerSonido();
+
 
 $gato = new Gato('mimi');
-$gato->hacerSonido();
 $gato->presentacion();
+$gato->hacerSonido();
+
+?>
